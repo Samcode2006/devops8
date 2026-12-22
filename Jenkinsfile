@@ -1,31 +1,18 @@
 pipeline {
     agent any
-    options {
-        skipDefaultCheckout()
-    }
+    
     stages {
-        stage('Checkout') {
-            steps {
-                checkout scm
-            }
-        }
         stage('Build') {
             steps {
+                echo 'Compiling Java program"
                 bat 'javac Main.java'
             }
         }
         stage('Test') {
             steps {
+                echo 'Running java app'
                 bat 'java Main'
             }
-        }
-    }
-    post {
-        success {
-            echo 'Pipeline Successful'
-        }
-        failure {
-            echo 'Pipeline Failed'
         }
     }
 }
