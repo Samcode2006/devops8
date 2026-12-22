@@ -1,9 +1,9 @@
 public class Main {
     public static void main(String[] args) {
-        int a = 10, b = 20;
+        int a = 50, b = 50;
         int sum = a + b;
 
-        if (sum != 30)
+        if (sum != 100)
             throw new AssertionError("Test Failed");
 
         System.out.println("Sum = " + sum);
