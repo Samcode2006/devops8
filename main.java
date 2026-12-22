@@ -1,12 +1,12 @@
 public class Main {
     public static void main(String[] args) {
-        int a = 50, b = 50;
-        int sum = a + b;
+        int a = 90, b = 50;
+        int diff = a - b;
 
-        if (sum != 100)
+        if (diff != 40)
             throw new AssertionError("Test Failed");
 
-        System.out.println("Sum = " + sum);
+        System.out.println("Diff = " + dif);
         System.out.println("Test Passed");
     }
 }
